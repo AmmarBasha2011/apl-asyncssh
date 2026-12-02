@@ -1,0 +1,20 @@
+{
+  "name": "asyncssh",
+  "package": "asyncssh",
+  "version": "1.0.0",
+  "title": "مكتبة asyncssh — SSH غير متزامن للغة APL",
+  "description": "SSH غير متزامن. كلمات عربية للغة APL تلف حزمة asyncssh.",
+  "entry": "asyncssh_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asyncssh"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asyncssh"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asyncssh"
+}
