@@ -24,7 +24,7 @@ pip install asyncssh
 
 ## الكلمات اللي بتضيفها
 
-**2222 عنصراً عربياً** (الدوال: 1321، الثوابت: 901).
+**2215 عنصراً عربياً** (الدوال: 1314، الثوابت: 901).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -219,13 +219,6 @@ pip install asyncssh
 | `آيو_إس_إس_إتش_بروسيس_بروسيس_خطأ` | `asyncssh.process.ProcessError` | دالة |
 | `آيو_إس_إس_إتش_بروسيس_مهلة_خطأ` | `asyncssh.process.TimeoutError` | دالة |
 | `آيو_إس_إس_إتش_بكس_11_حمّل_بكس_11_مفاتيح` | `asyncssh.pkcs11.load_pkcs11_keys` | دالة |
-| `آيو_إس_إس_إتش_بكس_11_سشبكس_11_سيسيون` | `asyncssh.pkcs11.SSHPKCS11Session` | دالة |
-| `آيو_إس_إس_إتش_بكس_11_سشبكس_11_سيسيون_أضف_ريف` | `asyncssh.pkcs11.SSHPKCS11Session.add_ref` | دالة |
-| `آيو_إس_إس_إتش_بكس_11_سشبكس_11_سيسيون_أغلق` | `asyncssh.pkcs11.SSHPKCS11Session.close` | دالة |
-| `آيو_إس_إس_إتش_بكس_11_سشبكس_11_سيسيون_افتح` | `asyncssh.pkcs11.SSHPKCS11Session.open` | دالة |
-| `آيو_إس_إس_إتش_بكس_11_سشبكس_11_سيسيون_جلب_مفاتيح` | `asyncssh.pkcs11.SSHPKCS11Session.get_keys` | دالة |
-| `آيو_إس_إس_إتش_بكس_11_سشبكس_11_مفتاح_زوج` | `asyncssh.pkcs11.SSHPKCS11KeyPair` | دالة |
-| `آيو_إس_إس_إتش_بكس_11_سشبكس_11_مفتاح_زوج_سيجن` | `asyncssh.pkcs11.SSHPKCS11KeyPair.sign` | دالة |
 | `آيو_إس_إس_إتش_بوبليك_مفتاح_SSHX_509_سيرتيفيكات` | `asyncssh.public_key.SSHX509Certificate` | دالة |
 | `آيو_إس_إس_إتش_بوبليك_مفتاح_SSHX_509_سيرتيفيكات_جينيرات` | `asyncssh.public_key.SSHX509Certificate.generate` | دالة |
 | `آيو_إس_إس_إتش_بوبليك_مفتاح_SSHX_509_سيرتيفيكات_سلسلة` | `asyncssh.public_key.SSHX509CertificateChain` | دالة |
